@@ -1,0 +1,12 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# Local development settings
+appsettings.Development.json
+
+# User-specific files
+*.user
+*.rsuser

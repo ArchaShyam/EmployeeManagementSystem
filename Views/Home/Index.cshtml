@@ -1,0 +1,105 @@
+﻿@{
+    ViewData["Title"] = "Dashboard";
+}
+
+<div class="container py-4">
+
+    <!-- Header -->
+    <div class="mb-4">
+        <h1 class="fw-bold">Employee Management System</h1>
+        <p class="text-muted">
+            Manage employees and departments from one place.
+        </p>
+    </div>
+
+    <!-- Statistics -->
+    <div class="row g-4 mb-4">
+
+        <div class="col-md-3">
+            <div class="card border-0 shadow-sm h-100">
+                <div class="card-body">
+                    <p class="text-muted mb-1">Total Employees</p>
+                    <h2 class="fw-bold">
+                        @ViewBag.EmployeeCount
+                    </h2>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card border-0 shadow-sm h-100">
+                <div class="card-body">
+                    <p class="text-muted mb-1">Active Employees</p>
+                    <h2 class="fw-bold text-success">
+                        @ViewBag.ActiveEmployeeCount
+                    </h2>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card border-0 shadow-sm h-100">
+                <div class="card-body">
+                    <p class="text-muted mb-1">Departments</p>
+                    <h2 class="fw-bold">
+                        @ViewBag.DepartmentCount
+                    </h2>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card border-0 shadow-sm h-100">
+                <div class="card-body">
+                    <p class="text-muted mb-1">Active Departments</p>
+                    <h2 class="fw-bold text-success">
+                        @ViewBag.ActiveDepartmentCount
+                    </h2>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Quick Actions -->
+    <div class="card border-0 shadow-sm">
+        <div class="card-body p-4">
+
+            <h4 class="fw-bold mb-2">Quick Actions</h4>
+
+            <p class="text-muted mb-4">
+                Quickly access employee and department management.
+            </p>
+
+            <div class="d-flex gap-2 flex-wrap">
+
+                <a asp-controller="Employees"
+                   asp-action="Index"
+                   class="btn btn-primary">
+                    Manage Employees
+                </a>
+
+                <a asp-controller="Employees"
+                   asp-action="Create"
+                   class="btn btn-outline-primary">
+                    Add Employee
+                </a>
+
+                <a asp-controller="Departments"
+                   asp-action="Index"
+                   class="btn btn-outline-secondary">
+                    Manage Departments
+                </a>
+
+                <a href="/swagger"
+                   target="_blank"
+                   class="btn btn-outline-dark">
+                    API Documentation
+                </a>
+
+            </div>
+
+        </div>
+    </div>
+
+</div>
